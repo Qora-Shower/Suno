@@ -1,0 +1,19 @@
+{
+  "lang": "de-DE",
+  "name": "Suno",
+  "short_name": "Suno",
+  "description": "A simple app for community for Roblox and much more :)",
+  "start_url": "/Suno/",
+  "background_color": "#ffffff",
+  "theme_color": "#121212",
+  "orientation": "any",
+  "display": "standalone",
+  "icons": [
+  {
+    "src": "/Suno/icon512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+]
+
+}
